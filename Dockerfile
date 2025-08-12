@@ -1,7 +1,6 @@
 FROM amazon/aws-lambda-python:latest-x86_64 AS build
 
-RUN sh -c "$(curl -fs https://raw.githubusercontent.com/umihico/docker-selenium-lambda/main/Dockerfile | \
-    sed -n '2,6{s/^RUN //;p}')"
+RUN sh -c "$(curl -fs https://raw.githubusercontent.com/umihico/docker-selenium-lambda/main/Dockerfile | sed -n '2,6{s/^RUN //;p}')"
 
 FROM amazon/aws-lambda-python:latest-x86_64
 
